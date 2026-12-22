@@ -55,6 +55,10 @@ public class Connexion {
 	}
 
 	public void setPort(int port) {
+//		if(this.port < 0) {
+//			throw new IllegalArgumentException("Numéro de port invalide");
+//		}
+		
 		this.port = port;
 	}
 
