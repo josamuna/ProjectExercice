@@ -3,6 +3,7 @@ CREATE DATABASE personnedb;
 
 USE personnedb;
 
+-- Table personne
 CREATE TABLE personne (
 	id INTEGER,
 	firstName VARCHAR(100) NOT NULL,
